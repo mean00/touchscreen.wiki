@@ -16,7 +16,7 @@ Exemple :
 - IdleScreen :  SCR;idle;battery_charge;free_space_in_GB
 - Boot       :  SCR;boot
 - Query      :   SCR;query
-                   Event:   EVT;query;[0|1]  (ingest or cancel)
+Event:   EVT;query;[0|1]  (ingest or cancel)
 
 
 ## Event
