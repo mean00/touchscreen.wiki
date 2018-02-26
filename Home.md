@@ -30,4 +30,4 @@ EVENT;screename;param1
 
 e.g.
 EVENT;query;[0|1]  (ingest=1 or cancel=0)
-EVENT;failure;0 or EVT;jobdone;0 , user clicked ok
+EVENT;failure;0 or EVENT;jobdone;0 , user clicked ok
