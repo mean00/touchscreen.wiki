@@ -17,6 +17,8 @@ Exemple :
 - Boot       :  SCR;boot
 - Query      :  SCR;query;source     source=0 => USB, source=1 => SD Card
 - Ingesting  :  SCR;ingesting;percent
+- Job done   : SCR;jobdone
+- Failure    : SCR;failure
 
 
 
@@ -27,4 +29,5 @@ If the screen can send event (key press,...), you'll receive
 EVT;screename;param1
 
 e.g.
-EVT;query;[0|1]  (ingest or cancel)
+EVT;query;[0|1]  (ingest=1 or cancel=0)
+EVT;failure;0 or EVT;jobdone;0 , user clicked ok
