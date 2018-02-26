@@ -26,8 +26,8 @@ Exemple :
 ## Event
 If the screen can send event (key press,...), you'll receive
 
-EVT;screename;param1
+EVENT;screename;param1
 
 e.g.
-EVT;query;[0|1]  (ingest=1 or cancel=0)
-EVT;failure;0 or EVT;jobdone;0 , user clicked ok
+EVENT;query;[0|1]  (ingest=1 or cancel=0)
+EVENT;failure;0 or EVT;jobdone;0 , user clicked ok
